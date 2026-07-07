@@ -1,7 +1,7 @@
 function Settings() {
   const WEB_DASHBOARD_URL = 'https://baseerah-ai-ten.vercel.app'
 
-  const MOBILE_APP_URL = 'exp://piupolu-khalid-alfudhil-8082.exp.direct'
+  const MOBILE_APP_URL = 'exp://192.168.8.219:8081'
 
   const hasMobileAppUrl = MOBILE_APP_URL.trim().length > 0
 
