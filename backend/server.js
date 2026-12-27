@@ -647,7 +647,7 @@ app.get('/', (req, res) => {
   res.send('Baseerah AI Backend is running')
 })
 
-app.post('/auth/register', async (req, res) => {
+app.post('/auth/register', authMiddleware, allowRoles('admin'), async (req, res) => {
   try {
     const { full_name, email, password, role } = req.body
 
