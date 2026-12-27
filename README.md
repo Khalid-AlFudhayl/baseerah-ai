@@ -22,7 +22,7 @@ A smart city platform designed to monitor, analyze, and visualize urban operatio
 
 # Overview
 
-Baseerah AI is an intelligent smart-city management platform developed as a Computer Science graduation project.
+Baseerah AI is a smart city dashboard prototype developed as a personal project. It uses simulated data.
 
 The system acts as a Digital Twin for cities by collecting, visualizing, and analyzing operational indicators such as:
 
@@ -216,7 +216,7 @@ Mobile App
 Computer Science Student  
 King Khalid University
 
-Graduation Project (2026–2027)
+Personal Project (2026)
 
 GitHub:
 https://github.com/Khalid-AlFudhayl
