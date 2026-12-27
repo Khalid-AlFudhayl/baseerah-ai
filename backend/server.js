@@ -62,8 +62,7 @@ const openai = process.env.OPENAI_API_KEY
   ? new OpenAI({ apiKey: process.env.OPENAI_API_KEY })
   : null
 
-const JWT_SECRET =
-  process.env.JWT_SECRET || 'baseerah_ai_super_secret_2026'
+const JWT_SECRET = process.env.JWT_SECRET
 
 const authMiddleware = (req, res, next) => {
   const authHeader = req.headers.authorization
